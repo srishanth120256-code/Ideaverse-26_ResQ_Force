@@ -1,0 +1,137 @@
+[
+  {
+    "name": "Apollo Hospitals Greams Road",
+    "lat": 13.0604,
+    "lon": 80.2496,
+    "type": "multi-speciality",
+    "beds": 560,
+    "icu_available": true,
+    "emergency": true
+  },
+  {
+    "name": "Fortis Malar Hospital",
+    "lat": 13.0203,
+    "lon": 80.2575,
+    "type": "cardiac",
+    "beds": 180,
+    "icu_available": true,
+    "emergency": true
+  },
+  {
+    "name": "MIOT International",
+    "lat": 13.0215,
+    "lon": 80.1850,
+    "type": "multi-speciality",
+    "beds": 1000,
+    "icu_available": true,
+    "emergency": true
+  },
+  {
+    "name": "Global Hospital Chennai",
+    "lat": 12.9149,
+    "lon": 80.2170,
+    "type": "multi-speciality",
+    "beds": 1000,
+    "icu_available": true,
+    "emergency": true
+  },
+  {
+    "name": "Rajiv Gandhi Government General Hospital",
+    "lat": 13.0827,
+    "lon": 80.2750,
+    "type": "government",
+    "beds": 2000,
+    "icu_available": true,
+    "emergency": true
+  },
+  {
+    "name": "Stanley Medical College Hospital",
+    "lat": 13.1067,
+    "lon": 80.2870,
+    "type": "government",
+    "beds": 1200,
+    "icu_available": true,
+    "emergency": true
+  },
+  {
+    "name": "SIMS Hospital Vadapalani",
+    "lat": 13.0541,
+    "lon": 80.2641,
+    "type": "multi-speciality",
+    "beds": 350,
+    "icu_available": true,
+    "emergency": true
+  },
+  {
+    "name": "Kauvery Hospital Chennai",
+    "lat": 13.0400,
+    "lon": 80.2490,
+    "type": "multi-speciality",
+    "beds": 200,
+    "icu_available": true,
+    "emergency": true
+  },
+  {
+    "name": "Billroth Hospitals",
+    "lat": 13.0722,
+    "lon": 80.2426,
+    "type": "multi-speciality",
+    "beds": 250,
+    "icu_available": true,
+    "emergency": true
+  },
+  {
+    "name": "Sri Ramachandra Medical Centre",
+    "lat": 13.0389,
+    "lon": 80.1403,
+    "type": "teaching",
+    "beds": 800,
+    "icu_available": true,
+    "emergency": true
+  },
+  {
+    "name": "Gleneagles Global Health City",
+    "lat": 12.9165,
+    "lon": 80.2207,
+    "type": "multi-speciality",
+    "beds": 1000,
+    "icu_available": true,
+    "emergency": true
+  },
+  {
+    "name": "Chettinad Hospital",
+    "lat": 12.7953,
+    "lon": 80.2169,
+    "type": "teaching",
+    "beds": 750,
+    "icu_available": true,
+    "emergency": true
+  },
+  {
+    "name": "SRM Medical College Hospital",
+    "lat": 12.8230,
+    "lon": 80.0450,
+    "type": "teaching",
+    "beds": 1200,
+    "icu_available": true,
+    "emergency": true
+  },
+  {
+    "name": "Government Kilpauk Medical College Hospital",
+    "lat": 13.0836,
+    "lon": 80.2418,
+    "type": "government",
+    "beds": 1000,
+    "icu_available": true,
+    "emergency": true
+  },
+  {
+    "name": "ESIC Medical College Hospital",
+    "lat": 13.0925,
+    "lon": 80.2003,
+    "type": "government",
+    "beds": 500,
+    "icu_available": true,
+    "emergency": true
+  }
+]

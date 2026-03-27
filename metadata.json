@@ -1,0 +1,5 @@
+{
+  "name": "ResQ Force",
+  "description": "A disaster response and emergency assistance platform connecting patients with response teams.",
+  "requestFramePermissions": ["microphone", "geolocation"]
+}
